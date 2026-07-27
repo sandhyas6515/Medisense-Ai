@@ -1,0 +1,6 @@
+{
+  "name": "MediSense AI",
+  "description": "AI-powered healthcare assistant platform for medical report analysis, parameter extraction, medication management, and AI medical consultations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
